@@ -4,9 +4,7 @@ A small but complete online-store frontend: product catalog with search, filters
 
 🔗 **Live demo:** https://IvanRak9.github.io/react-store/
 
-<!-- After deploying, add screenshots to /screenshots and uncomment:
-![Catalog](screenshots/catalog.png)
--->
+![Catalog](screenshots/catalog.jpg)
 
 ## Features
 
