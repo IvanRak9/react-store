@@ -4,7 +4,7 @@ A small but complete online-store frontend: product catalog with search, filters
 
 🔗 **Live demo:** https://IvanRak9.github.io/react-store/
 
-![Catalog](screenshots/catalog.jpg)
+![ShopLite screenshots](screenshots/showcase.png)
 
 ## Features
 
